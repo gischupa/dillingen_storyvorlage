@@ -9,7 +9,7 @@ bereits am Horizont. Freddy liebte solche Abende,
 denn sie versprachen Abenteuer und Entdeckungen.
 
 Freddy war nicht allein. Seine beste Freundin,
-Shelly, die weise Schildkröte, lebte ebenfalls am
+Shelly, die weiße Schildkröte, lebte ebenfalls am
 Teich. Shelly war für ihre ruhige und besonnene
 Art bekannt, aber sie konnte auch sehr mutig sein,
 wenn es darauf ankam.
